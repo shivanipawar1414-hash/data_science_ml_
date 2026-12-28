@@ -1,0 +1,20 @@
+[project]
+name = "data-science-ml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "shivani pawar", email = "shivanipawar1414@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+]
+
+[project.scripts]
+data-science-ml = "data_science_ml:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
